@@ -15,7 +15,7 @@
  * 3. Export it for type safety and external use
  */
 
-import { exampleBlock } from "./exampleBlock";
+import { sendEmail } from "./sendEmail";
 
 /**
  * Dictionary of all available blocks
@@ -23,10 +23,8 @@ import { exampleBlock } from "./exampleBlock";
  * Value: block definition
  */
 export const blocks = {
-  example: exampleBlock,
-  // Add more blocks here:
-  // myNewBlock: myNewBlock,
+  sendEmail: sendEmail,
 } as const;
 
 // Named exports for individual blocks (optional, for external imports)
-export { exampleBlock };
+export { sendEmail };
